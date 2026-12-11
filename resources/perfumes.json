@@ -3833,52 +3833,6 @@
     "link": "https://www.chogangroupspa.com/product_referral/12671/ELS919337"
   },
   {
-    "name": "Glory For Her",
-    "number": "93W",
-    "sex": "Damen",
-    "image": "perfume_women.jpg",
-    "classes": [],
-    "sizes": [
-      "15ml",
-      "30ml",
-      "70ml"
-    ],
-    "prices": [
-      "17,90€",
-      "29,50€",
-      "57,00€"
-    ],
-    "description": "Ein neuer, exklusiver Duft, der für die moderne Frau entwickelt wurde – selbstbewusst und gleichzeitig voller Anmut und femininer Ausstrahlung.",
-    "olfactory_group": [
-      "Chypre",
-      "Fruchtig"
-    ],
-    "pyramid": {
-      "top": [
-        "Apfel",
-        "Bergamotte",
-        "Patschuli",
-        "rosa Pfeffer",
-        "Veilchen",
-        "Zitrone"
-      ],
-      "heart": [
-        "Moschus",
-        "Rose",
-        "Sandelholz",
-        "Styrax"
-      ],
-      "base": [
-        "Ambra",
-        "Flieder",
-        "Pfirsich",
-        "schwarze Johannisbeere",
-        "Ylang-Ylang"
-      ]
-    },
-    "link": "https://www.chogangroupspa.com/product_referral/9017/ELS919337"
-  },
-  {
     "name": "Revenant Intense",
     "number": "94M",
     "sex": "Herren",
@@ -6592,6 +6546,44 @@
     "link": "https://www.chogangroupspa.com/product_referral/13706/ELS919337"
   },
   {
+    "name": "Frozen Crest",
+    "number": "165U",
+    "sex": "Unisex",
+    "image": "perfume_men.jpg",
+    "classes": [],
+    "sizes": [
+      "15ml",
+      "30ml",
+      "70ml"
+    ],
+    "prices": [
+      "14,90€",
+      "25,50€",
+      "48,00€"
+    ],
+    "description": "Ausgewogen, romantisch und intensiv, aber nicht aufdringlich – ein Duft, der an kristallklares Wasser aus den herrlichen Schweizer Alpen erinnert, an Entspannung und Versöhnung mit sich selbst: Szenarien, die nur eine unberührte und beeindruckende Landschaft bieten kann. Den frischen Zitrusnoten der Kopfnote folgt eine Herznote aus grünem Tee und Waldbeeren, die den Weg für schöne und harmonische holzige und moschusartige Noten ebnet.",
+    "olfactory_group": [
+      "Aromatisch"
+    ],
+    "pyramid": {
+      "top": [
+        "Bergamotte",
+        "Mandarinorange"
+      ],
+      "heart": [
+        "schwarze Johannisbeere",
+        "Tee"
+      ],
+      "base": [
+        "Galbanharz",
+        "Moschus",
+        "Pomeranze",
+        "Sandelholz"
+      ]
+    },
+    "link": "https://www.chogangroupspa.com/product_referral/9041/ELS919337"
+  },
+  {
     "name": "Night Gem",
     "number": "166W",
     "sex": "Damen",
@@ -6718,6 +6710,52 @@
       ]
     },
     "link": "https://www.chogangroupspa.com/product_referral/16126/ELS919337"
+  },
+  {
+    "name": "Glory For Her",
+    "number": "169W",
+    "sex": "Damen",
+    "image": "perfume_women.jpg",
+    "classes": [],
+    "sizes": [
+      "15ml",
+      "30ml",
+      "70ml"
+    ],
+    "prices": [
+      "17,90€",
+      "29,50€",
+      "57,00€"
+    ],
+    "description": "Ein neuer, exklusiver Duft, der für die moderne Frau entwickelt wurde – selbstbewusst und gleichzeitig voller Anmut und femininer Ausstrahlung.",
+    "olfactory_group": [
+      "Chypre",
+      "Fruchtig"
+    ],
+    "pyramid": {
+      "top": [
+        "Apfel",
+        "Bergamotte",
+        "Patschuli",
+        "rosa Pfeffer",
+        "Veilchen",
+        "Zitrone"
+      ],
+      "heart": [
+        "Moschus",
+        "Rose",
+        "Sandelholz",
+        "Styrax"
+      ],
+      "base": [
+        "Ambra",
+        "Flieder",
+        "Pfirsich",
+        "schwarze Johannisbeere",
+        "Ylang-Ylang"
+      ]
+    },
+    "link": "https://www.chogangroupspa.com/product_referral/9017/ELS919337"
   },
   {
     "name": "Scarlet Fire",
