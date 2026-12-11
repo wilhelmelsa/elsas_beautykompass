@@ -2270,44 +2270,6 @@
     "link": "https://www.chogangroupspa.com/product_referral/12166/ELS919337"
   },
   {
-    "name": "Frozen Crest",
-    "number": "44U",
-    "sex": "Unisex",
-    "image": "perfume_men.jpg",
-    "classes": [],
-    "sizes": [
-      "15ml",
-      "30ml",
-      "70ml"
-    ],
-    "prices": [
-      "14,90€",
-      "25,50€",
-      "48,00€"
-    ],
-    "description": "Ausgewogen, romantisch und intensiv, aber nicht aufdringlich – ein Duft, der an kristallklares Wasser aus den herrlichen Schweizer Alpen erinnert, an Entspannung und Versöhnung mit sich selbst: Szenarien, die nur eine unberührte und beeindruckende Landschaft bieten kann. Den frischen Zitrusnoten der Kopfnote folgt eine Herznote aus grünem Tee und Waldbeeren, die den Weg für schöne und harmonische holzige und moschusartige Noten ebnet.",
-    "olfactory_group": [
-      "Aromatisch"
-    ],
-    "pyramid": {
-      "top": [
-        "Bergamotte",
-        "Mandarinorange"
-      ],
-      "heart": [
-        "schwarze Johannisbeere",
-        "Tee"
-      ],
-      "base": [
-        "Galbanharz",
-        "Moschus",
-        "Pomeranze",
-        "Sandelholz"
-      ]
-    },
-    "link": "https://www.chogangroupspa.com/product_referral/9041/ELS919337"
-  },
-  {
     "name": "Baby Boy - Parfüm für Jungen",
     "number": "45B",
     "sex": "Kinder",
@@ -3056,49 +3018,6 @@
     "link": "https://www.chogangroupspa.com/product_referral/12391/ELS919337"
   },
   {
-    "name": "Glory For Him",
-    "number": "167M",
-    "sex": "Herren",
-    "image": "perfume_men.jpg",
-    "classes": [],
-    "sizes": [
-      "15ml",
-      "30ml",
-      "70ml"
-    ],
-    "prices": [
-      "17,90€",
-      "29,50€",
-      "57,00€"
-    ],
-    "description": "Dieser markante, magnetische und kühne Duft entfaltet eine Sillage, die die Stärke eines Menschen ausstrahlt, der sich seiner selbst vollkommen sicher ist und seine Einzigartigkeit selbstbewusst zum Ausdruck bringt.",
-    "olfactory_group": [
-      "Chypre",
-      "Fruchtig"
-    ],
-    "pyramid": {
-      "top": [
-        "Ananas",
-        "Apfel",
-        "Bergamotte",
-        "schwarze Johannisbeere"
-      ],
-      "heart": [
-        "Birke",
-        "Jasmin",
-        "Patschuli",
-        "Rose"
-      ],
-      "base": [
-        "Ambergris",
-        "Eichenmoos",
-        "Moschus",
-        "Vanille"
-      ]
-    },
-    "link": "https://www.chogangroupspa.com/product_referral/16116/ELS919337"
-  },
-  {
     "name": "Seaside",
     "number": "69M",
     "sex": "Herren",
@@ -3609,50 +3528,6 @@
       ]
     },
     "link": "https://www.chogangroupspa.com/product_referral/9073/ELS919337"
-  },
-  {
-    "name": "Indigo",
-    "number": "168M",
-    "sex": "Herren",
-    "image": "perfume_men.jpg",
-    "classes": [],
-    "sizes": [
-      "15ml",
-      "30ml",
-      "70ml"
-    ],
-    "prices": [
-      "11,90€",
-      "18,00€",
-      "35,00€"
-    ],
-    "description": "Ein Duft, der Kraft und unbändige Leidenschaft ausstrahlt – so unaufhaltsam wie die Wellen des Meeres. Die Komposition überrascht mit sinnlichen mediterranen Noten und unwiderstehlichen aromatischen Akkorden.",
-    "olfactory_group": [
-      "Aromatisch",
-      "Fougère"
-    ],
-    "pyramid": {
-      "top": [
-        "aquatische Noten",
-        "Bergamotte",
-        "Feigenblatt",
-        "Pink Grapefruit"
-      ],
-      "heart": [
-        "Ambroxan",
-        "Papyrus",
-        "Patschuli",
-        "Pfeffer",
-        "Veilchenblatt"
-      ],
-      "base": [
-        "Moschus",
-        "Safran",
-        "Tonkabohne",
-        "Weihrauch"
-      ]
-    },
-    "link": "https://www.chogangroupspa.com/product_referral/16126/ELS919337"
   },
   {
     "name": "Serendipity",
@@ -4864,45 +4739,6 @@
       ]
     },
     "link": "https://www.chogangroupspa.com/product_referral/13066/ELS919337"
-  },
-  {
-    "name": "Scarlet Fire",
-    "number": "170U",
-    "sex": "Unisex",
-    "image": "perfume_luxury_red.jpg",
-    "classes": [
-      "Luxury Line"
-    ],
-    "sizes": [
-      "15ml",
-      "50ml"
-    ],
-    "prices": [
-      "19,90€",
-      "52,00€"
-    ],
-    "description": "Ein strahlender, komplexer und intensiver Duft, dessen Noten sich zu einer sinnlichen und reinen Harmonie vereinen: Perfekt für Liebhaberinnen und Liebhaber süßer und umhüllender Düfte. Der Duft verwöhnt die Haut mit blumigen, ambrierten Noten und einem Hauch von Holz. Eine poetische Alchimie, in der sich die Zartheit des Jasmins mit den mineralischen Nuancen von Ambergris und den holzigen Akkorden frisch geschnittener Zeder verbindet.",
-    "olfactory_group": [
-      "Blumig",
-      "Orientalisch"
-    ],
-    "pyramid": {
-      "top": [
-        "Jasmin",
-        "Safran"
-      ],
-      "heart": [
-        "Ambergris",
-        "Amberwood"
-      ],
-      "base": [
-        "Ambroxan",
-        "Balsamtanne",
-        "Eichenmoos",
-        "Zeder"
-      ]
-    },
-    "link": "https://www.chogangroupspa.com/product_referral/16151/ELS919337"
   },
   {
     "name": "Dark Affair",
@@ -6756,7 +6592,7 @@
     "link": "https://www.chogangroupspa.com/product_referral/13706/ELS919337"
   },
   {
-    "name": "Unfold",
+    "name": "Night Gem",
     "number": "166W",
     "sex": "Damen",
     "image": "perfume_women.jpg",
@@ -6767,9 +6603,9 @@
       "70ml"
     ],
     "prices": [
-      "13,90€",
-      "23,50€",
-      "45,00€"
+      "11,90€",
+      "18,00€",
+      "35,00€"
     ],
     "description": "Dieser Duft ist für die selbstbewusste Frau, die mit erhobenem Haupt durchs Leben geht. Er ist prachtvoll, exzentrisch und glamourös und besitzt zugleich eine ironische Note. Ein Duft, der von der opulenten Schleppe einer Abendrobe inspiriert ist.",
     "olfactory_group": [
@@ -6795,6 +6631,132 @@
       ]
     },
     "link": "https://www.chogangroupspa.com/product_referral/16101/ELS919337"
+  },
+  {
+    "name": "Glory For Him",
+    "number": "167M",
+    "sex": "Herren",
+    "image": "perfume_men.jpg",
+    "classes": [],
+    "sizes": [
+      "15ml",
+      "30ml",
+      "70ml"
+    ],
+    "prices": [
+      "17,90€",
+      "29,50€",
+      "57,00€"
+    ],
+    "description": "Dieser markante, magnetische und kühne Duft entfaltet eine Sillage, die die Stärke eines Menschen ausstrahlt, der sich seiner selbst vollkommen sicher ist und seine Einzigartigkeit selbstbewusst zum Ausdruck bringt.",
+    "olfactory_group": [
+      "Chypre",
+      "Fruchtig"
+    ],
+    "pyramid": {
+      "top": [
+        "Ananas",
+        "Apfel",
+        "Bergamotte",
+        "schwarze Johannisbeere"
+      ],
+      "heart": [
+        "Birke",
+        "Jasmin",
+        "Patschuli",
+        "Rose"
+      ],
+      "base": [
+        "Ambergris",
+        "Eichenmoos",
+        "Moschus",
+        "Vanille"
+      ]
+    },
+    "link": "https://www.chogangroupspa.com/product_referral/16116/ELS919337"
+  },
+  {
+    "name": "Indigo",
+    "number": "168M",
+    "sex": "Herren",
+    "image": "perfume_men.jpg",
+    "classes": [],
+    "sizes": [
+      "15ml",
+      "30ml",
+      "70ml"
+    ],
+    "prices": [
+      "11,90€",
+      "18,00€",
+      "35,00€"
+    ],
+    "description": "Ein Duft, der Kraft und unbändige Leidenschaft ausstrahlt – so unaufhaltsam wie die Wellen des Meeres. Die Komposition überrascht mit sinnlichen mediterranen Noten und unwiderstehlichen aromatischen Akkorden.",
+    "olfactory_group": [
+      "Aromatisch",
+      "Fougère"
+    ],
+    "pyramid": {
+      "top": [
+        "aquatische Noten",
+        "Bergamotte",
+        "Feigenblatt",
+        "Pink Grapefruit"
+      ],
+      "heart": [
+        "Ambroxan",
+        "Papyrus",
+        "Patschuli",
+        "Pfeffer",
+        "Veilchenblatt"
+      ],
+      "base": [
+        "Moschus",
+        "Safran",
+        "Tonkabohne",
+        "Weihrauch"
+      ]
+    },
+    "link": "https://www.chogangroupspa.com/product_referral/16126/ELS919337"
+  },
+  {
+    "name": "Scarlet Fire",
+    "number": "170U",
+    "sex": "Unisex",
+    "image": "perfume_luxury_red.jpg",
+    "classes": [
+      "Luxury Line"
+    ],
+    "sizes": [
+      "15ml",
+      "50ml"
+    ],
+    "prices": [
+      "19,90€",
+      "52,00€"
+    ],
+    "description": "Ein strahlender, komplexer und intensiver Duft, dessen Noten sich zu einer sinnlichen und reinen Harmonie vereinen: Perfekt für Liebhaberinnen und Liebhaber süßer und umhüllender Düfte. Der Duft verwöhnt die Haut mit blumigen, ambrierten Noten und einem Hauch von Holz. Eine poetische Alchimie, in der sich die Zartheit des Jasmins mit den mineralischen Nuancen von Ambergris und den holzigen Akkorden frisch geschnittener Zeder verbindet.",
+    "olfactory_group": [
+      "Blumig",
+      "Orientalisch"
+    ],
+    "pyramid": {
+      "top": [
+        "Jasmin",
+        "Safran"
+      ],
+      "heart": [
+        "Ambergris",
+        "Amberwood"
+      ],
+      "base": [
+        "Ambroxan",
+        "Balsamtanne",
+        "Eichenmoos",
+        "Zeder"
+      ]
+    },
+    "link": "https://www.chogangroupspa.com/product_referral/16151/ELS919337"
   },
   {
     "name": "Sirocco",
